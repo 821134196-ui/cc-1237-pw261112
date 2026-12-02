@@ -1,0 +1,141 @@
+{
+  "P1": {
+    "original_lines": [
+      {
+        "segment_id": "P1:gpu-7-seg-0002",
+        "device_id": "gpu-7",
+        "pod_id": "pod-a",
+        "category": "IDLE_RESERVED",
+        "start": "2026-12-01T09:00:00+00:00",
+        "end": "2026-12-01T11:00:00+00:00",
+        "seconds": 7200,
+        "rate_cents_per_min": 20,
+        "amount_cents": 2400
+      }
+    ],
+    "vouchers": [
+      {
+        "voucher_id": "P1-voucher-01",
+        "reason": "驱动会话日志延迟上传",
+        "net_delta_cents": 9600,
+        "reversing": [
+          {
+            "segment_id": "P1:gpu-7-seg-0002",
+            "device_id": "gpu-7",
+            "pod_id": "pod-a",
+            "category": "IDLE_RESERVED",
+            "start": "2026-12-01T09:00:00+00:00",
+            "end": "2026-12-01T11:00:00+00:00",
+            "seconds": 7200,
+            "rate_cents_per_min": 20,
+            "amount_cents": -2400
+          }
+        ],
+        "new_lines": [
+          {
+            "segment_id": "P1:gpu-7-seg-0002",
+            "device_id": "gpu-7",
+            "pod_id": "pod-a",
+            "category": "OCCUPIED",
+            "start": "2026-12-01T09:00:00+00:00",
+            "end": "2026-12-01T11:00:00+00:00",
+            "seconds": 7200,
+            "rate_cents_per_min": 100,
+            "amount_cents": 12000
+          }
+        ],
+        "segment_annotations": [
+          [
+            "P1:gpu-7-seg-0002",
+            "IDLE_RESERVED",
+            "OCCUPIED"
+          ]
+        ]
+      }
+    ],
+    "effective_lines": [
+      {
+        "segment_id": "P1:gpu-7-seg-0002",
+        "device_id": "gpu-7",
+        "pod_id": "pod-a",
+        "category": "OCCUPIED",
+        "start": "2026-12-01T09:00:00+00:00",
+        "end": "2026-12-01T11:00:00+00:00",
+        "seconds": 7200,
+        "rate_cents_per_min": 100,
+        "amount_cents": 12000
+      }
+    ],
+    "total_cents": 12000
+  },
+  "P2": {
+    "original_lines": [
+      {
+        "segment_id": "P2:gpu-7-seg-0004",
+        "device_id": "gpu-7",
+        "pod_id": "pod-c",
+        "category": "IDLE_RESERVED",
+        "start": "2026-12-01T15:00:00+00:00",
+        "end": "2026-12-01T16:00:00+00:00",
+        "seconds": 3600,
+        "rate_cents_per_min": 20,
+        "amount_cents": 1200
+      }
+    ],
+    "vouchers": [
+      {
+        "voucher_id": "P2-voucher-01",
+        "reason": "驱动修正：pod 标记错误，d-bad 作废",
+        "net_delta_cents": 6000,
+        "reversing": [],
+        "new_lines": [
+          {
+            "segment_id": "P2:gpu-7-seg-0002",
+            "device_id": "gpu-7",
+            "pod_id": "pod-b",
+            "category": "OCCUPIED",
+            "start": "2026-12-01T13:00:00+00:00",
+            "end": "2026-12-01T14:00:00+00:00",
+            "seconds": 3600,
+            "rate_cents_per_min": 100,
+            "amount_cents": 6000
+          }
+        ],
+        "segment_annotations": [
+          [
+            "P2:gpu-7-seg-0002",
+            "EVIDENCE_INSUFFICIENT",
+            "OCCUPIED"
+          ]
+        ]
+      }
+    ],
+    "effective_lines": [
+      {
+        "segment_id": "P2:gpu-7-seg-0002",
+        "device_id": "gpu-7",
+        "pod_id": "pod-b",
+        "category": "OCCUPIED",
+        "start": "2026-12-01T13:00:00+00:00",
+        "end": "2026-12-01T14:00:00+00:00",
+        "seconds": 3600,
+        "rate_cents_per_min": 100,
+        "amount_cents": 6000
+      },
+      {
+        "segment_id": "P2:gpu-7-seg-0004",
+        "device_id": "gpu-7",
+        "pod_id": "pod-c",
+        "category": "IDLE_RESERVED",
+        "start": "2026-12-01T15:00:00+00:00",
+        "end": "2026-12-01T16:00:00+00:00",
+        "seconds": 3600,
+        "rate_cents_per_min": 20,
+        "amount_cents": 1200
+      }
+    ],
+    "total_cents": 7200,
+    "voucher_count": 1,
+    "original_lines_immutable": true
+  }
+}

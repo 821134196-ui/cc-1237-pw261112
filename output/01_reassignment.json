@@ -1,0 +1,188 @@
+{
+  "period_id": "2026-12-01/gpu-7",
+  "segments": [
+    {
+      "segment_id": "2026-12-01/gpu-7:gpu-7-seg-0001",
+      "start": "2026-12-01T08:00:00+00:00",
+      "end": "2026-12-01T11:30:00+00:00",
+      "category": "OCCUPIED",
+      "driver_pod": "pod-a",
+      "receipt_pod": "pod-a",
+      "reasons": [],
+      "source_ids": [
+        "d-a",
+        "r-a"
+      ]
+    },
+    {
+      "segment_id": "2026-12-01/gpu-7:gpu-7-seg-0002",
+      "start": "2026-12-01T11:30:00+00:00",
+      "end": "2026-12-01T12:00:00+00:00",
+      "category": "UNCLAIMED_IDLE",
+      "driver_pod": null,
+      "receipt_pod": null,
+      "reasons": [],
+      "source_ids": []
+    },
+    {
+      "segment_id": "2026-12-01/gpu-7:gpu-7-seg-0003",
+      "start": "2026-12-01T12:00:00+00:00",
+      "end": "2026-12-01T14:30:00+00:00",
+      "category": "OCCUPIED",
+      "driver_pod": "pod-b",
+      "receipt_pod": "pod-b",
+      "reasons": [],
+      "source_ids": [
+        "d-b",
+        "r-b"
+      ]
+    },
+    {
+      "segment_id": "2026-12-01/gpu-7:gpu-7-seg-0004",
+      "start": "2026-12-01T14:30:00+00:00",
+      "end": "2026-12-01T15:30:00+00:00",
+      "category": "IDLE_RESERVED",
+      "driver_pod": null,
+      "receipt_pod": "pod-b",
+      "reasons": [],
+      "source_ids": [
+        "r-b"
+      ]
+    },
+    {
+      "segment_id": "2026-12-01/gpu-7:gpu-7-seg-0005",
+      "start": "2026-12-01T15:30:00+00:00",
+      "end": "2026-12-01T16:00:00+00:00",
+      "category": "UNCLAIMED_IDLE",
+      "driver_pod": null,
+      "receipt_pod": null,
+      "reasons": [],
+      "source_ids": []
+    },
+    {
+      "segment_id": "2026-12-01/gpu-7:gpu-7-seg-0006",
+      "start": "2026-12-01T16:00:00+00:00",
+      "end": "2026-12-01T16:30:00+00:00",
+      "category": "OCCUPIED",
+      "driver_pod": "pod-c",
+      "receipt_pod": "pod-c",
+      "reasons": [],
+      "source_ids": [
+        "d-c",
+        "r-c"
+      ]
+    },
+    {
+      "segment_id": "2026-12-01/gpu-7:gpu-7-seg-0007",
+      "start": "2026-12-01T16:30:00+00:00",
+      "end": "2026-12-01T17:00:00+00:00",
+      "category": "IDLE_RESERVED",
+      "driver_pod": null,
+      "receipt_pod": "pod-c",
+      "reasons": [],
+      "source_ids": [
+        "r-c"
+      ]
+    },
+    {
+      "segment_id": "2026-12-01/gpu-7:gpu-7-seg-0008",
+      "start": "2026-12-01T17:00:00+00:00",
+      "end": "2026-12-01T17:30:00+00:00",
+      "category": "EVIDENCE_INSUFFICIENT",
+      "driver_pod": "pod-x",
+      "receipt_pod": "pod-c",
+      "reasons": [
+        "POD_MISMATCH"
+      ],
+      "source_ids": [
+        "d-x",
+        "r-c"
+      ]
+    },
+    {
+      "segment_id": "2026-12-01/gpu-7:gpu-7-seg-0009",
+      "start": "2026-12-01T17:30:00+00:00",
+      "end": "2026-12-01T18:00:00+00:00",
+      "category": "IDLE_RESERVED",
+      "driver_pod": null,
+      "receipt_pod": "pod-c",
+      "reasons": [],
+      "source_ids": [
+        "r-c"
+      ]
+    }
+  ],
+  "bill_lines": [
+    {
+      "segment_id": "2026-12-01/gpu-7:gpu-7-seg-0001",
+      "device_id": "gpu-7",
+      "pod_id": "pod-a",
+      "category": "OCCUPIED",
+      "start": "2026-12-01T08:00:00+00:00",
+      "end": "2026-12-01T11:30:00+00:00",
+      "seconds": 12600,
+      "rate_cents_per_min": 100,
+      "amount_cents": 21000
+    },
+    {
+      "segment_id": "2026-12-01/gpu-7:gpu-7-seg-0003",
+      "device_id": "gpu-7",
+      "pod_id": "pod-b",
+      "category": "OCCUPIED",
+      "start": "2026-12-01T12:00:00+00:00",
+      "end": "2026-12-01T14:30:00+00:00",
+      "seconds": 9000,
+      "rate_cents_per_min": 100,
+      "amount_cents": 15000
+    },
+    {
+      "segment_id": "2026-12-01/gpu-7:gpu-7-seg-0004",
+      "device_id": "gpu-7",
+      "pod_id": "pod-b",
+      "category": "IDLE_RESERVED",
+      "start": "2026-12-01T14:30:00+00:00",
+      "end": "2026-12-01T15:30:00+00:00",
+      "seconds": 3600,
+      "rate_cents_per_min": 20,
+      "amount_cents": 1200
+    },
+    {
+      "segment_id": "2026-12-01/gpu-7:gpu-7-seg-0006",
+      "device_id": "gpu-7",
+      "pod_id": "pod-c",
+      "category": "OCCUPIED",
+      "start": "2026-12-01T16:00:00+00:00",
+      "end": "2026-12-01T16:30:00+00:00",
+      "seconds": 1800,
+      "rate_cents_per_min": 100,
+      "amount_cents": 3000
+    },
+    {
+      "segment_id": "2026-12-01/gpu-7:gpu-7-seg-0007",
+      "device_id": "gpu-7",
+      "pod_id": "pod-c",
+      "category": "IDLE_RESERVED",
+      "start": "2026-12-01T16:30:00+00:00",
+      "end": "2026-12-01T17:00:00+00:00",
+      "seconds": 1800,
+      "rate_cents_per_min": 20,
+      "amount_cents": 600
+    },
+    {
+      "segment_id": "2026-12-01/gpu-7:gpu-7-seg-0009",
+      "device_id": "gpu-7",
+      "pod_id": "pod-c",
+      "category": "IDLE_RESERVED",
+      "start": "2026-12-01T17:30:00+00:00",
+      "end": "2026-12-01T18:00:00+00:00",
+      "seconds": 1800,
+      "rate_cents_per_min": 20,
+      "amount_cents": 600
+    }
+  ],
+  "pod_totals_cents": {
+    "pod-a": 21000,
+    "pod-b": 16200,
+    "pod-c": 4200
+  }
+}
